@@ -29,6 +29,11 @@
 // >>> sua resposta do DESAFIO 1 <<<
 
 
+   let filmes = ["Matrix", "Coringa", "Duna", "Titanic", "Up"];
+   console.log("D1:", filmes[0], filmes[filmes.length - 1]);
+
+
+
 /* DESAFIO 2
    OBJETIVO: mostrar a frase "Minha lista tem X filmes" (X = quantos).
    DICA: quantos itens -> filmes.length ; junte textos com +
@@ -36,6 +41,8 @@
        console.log("Tenho " + cores.length + " cores");
 */
 // >>> sua resposta do DESAFIO 2 <<<
+
+console.log("D2: Minha lista tem " + filmes.length + " filmes");
 
 
 /* ===== PARTE B — MODIFICAR O ARRAY ===== */
@@ -53,6 +60,13 @@
 // >>> sua resposta do DESAFIO 3 <<<
 
 
+
+let compras = ["pão", "leite"];
+ compras.push("ovos");
+ compras.pop();
+ console.log("D3:", compras);
+
+
 /* DESAFIO 4
    OBJETIVO: no array de compras, trocar a POSIÇÃO 0 por "pão integral".
    DICA: trocar um item -> array[0] = "novo valor";
@@ -61,6 +75,9 @@
        console.log(compras);
 */
 // >>> sua resposta do DESAFIO 4 <<<
+
+compras[0] = "pão integral";
+       console.log("D4:", compras);
 
 
 /* ===== PARTE C — PERCORRER COM for ===== */
@@ -76,6 +93,11 @@
        }
 */
 // >>> sua resposta do DESAFIO 5 <<<
+
+let turma = ["Ana", "Bruno", "Carla", "Diego"];
+for (let i = 0; i < turma.length; i++) {
+   console.log("D5: " + (i + 1) + " - " + turma[i]);
+}
 
 
 /* DESAFIO 6
@@ -93,6 +115,13 @@
 // >>> sua resposta do DESAFIO 6 <<<
 
 
+let precos = [10, 25, 8, 42];
+       let total = 0;
+       for (let i = 0; i < precos.length; i++) {
+         total = total + precos[i];
+       }
+       console.log("D6: total = " + total);
+
 /* DESAFIO 7
    OBJETIVO: criar 'palavras' com 5 palavras e contar quantas têm
              MAIS DE 5 letras. Mostrar o total.
@@ -109,6 +138,16 @@
 */
 // >>> sua resposta do DESAFIO 7 <<<
 
+let nomes = ["cachorro", "gato", "elefante", "cavalo", "jacare"];
+let conta = 0;
+
+for (let i = 0; i < nomes.length; i++) {
+  if (nomes[i].length > 5) {
+    conta = conta + 1;
+  }
+}
+
+console.log(conta);
 
 /* ===== PARTE D — PROJETO ===== */
 
@@ -122,6 +161,12 @@
        console.log("Total: " + fila.length);
 */
 // >>> sua resposta do DESAFIO 8 <<<
+
+ let fila = [];
+       fila.push("Guilherme");
+       fila.push("Ivanildo");
+       fila.push("Camila");
+       console.log("D8: Total de convidado: " + fila.length);
 
 
 /* ===== DESAFIOS EXTRAS (★ para quem terminar antes) ===== */
@@ -140,6 +185,13 @@
 */
 // >>> sua resposta do DESAFIO 9 <<<
 
+ let idades = [30, 45, 22, 19, 13];
+       let maior = idades[0];
+       for (let i = 1; i < idades.length; i++) {
+         if (idades[i] > maior) { maior = idades[i]; }
+       }
+       console.log("D9: Maior = " + maior);
+
 
 /* DESAFIO 10 ★
    OBJETIVO: dado turma = ["Ana", "Bruno", "Carla"], mostrar os nomes
@@ -153,3 +205,8 @@
        }
 */
 // >>> sua resposta do DESAFIO 10 <<<
+
+let letras = ["Camila", "Guilherme", "Ivanildo"];
+       for (let i = letras.length - 1; i >= 0; i--) {
+         console.log("D10:", letras[i]);
+       }
